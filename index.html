@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Privacy Policy | Kognix Technologies</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ---------- THEME VARIABLES ---------- */
+:root{
+  --bg:#ffffff;
+  --surface:#f5f5f5;
+  --card:#ffffff;
+  --text:#111827;
+  --muted:#6b7280;
+  --border:#e5e7eb;
+}
+
+[data-theme="dark"]{
+  --bg:#0a0a0a;
+  --surface:#121212;
+  --card:#1e1e1e;
+  --text:#f3f4f6;
+  --muted:#9ca3af;
+  --border:rgba(255,255,255,.08);
+}
+
+/* ---------- BASE ---------- */
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,system-ui}
+body{background:var(--bg);color:var(--text);transition:.25s}
+
+a{color:inherit;text-decoration:none}
+
+/* ---------- HEADER ---------- */
+header{
+  border-bottom:1px solid var(--border);
+  padding:30px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  max-width:1100px;
+  margin:auto;
+}
+header h1{font-size:22px;font-weight:700}
+.toggle{
+  padding:8px 14px;
+  border:1px solid var(--border);
+  background:var(--card);
+  border-radius:999px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+/* ---------- LAYOUT ---------- */
+.container{
+  max-width:900px;
+  margin:40px auto 80px;
+  padding:0 20px;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:40px;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+h2{font-size:28px;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:30px}
+
+h3{margin-top:26px;font-size:18px}
+p{margin:10px 0;color:var(--muted);line-height:1.7}
+ul{margin:10px 0 10px 20px;color:var(--muted)}
+li{margin:6px 0}
+
+/* ---------- FOOTER ---------- */
+footer{
+  text-align:center;
+  color:var(--muted);
+  font-size:14px;
+  margin-top:60px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Kognix Technologies</h1>
+  <button class="toggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h2>Privacy Policy</h2>
+    <p class="sub">Effective Date: 08/01/2026</p>
+
+    <p>Kognix Technologies (“we”, “our”, “us”) is committed to protecting your privacy and maintaining the confidentiality of your personal information.</p>
+
+    <h3>1. Information We Collect</h3>
+    <ul>
+      <li>Name, email address, phone number, organization details</li>
+      <li>Technical data such as IP address and browser type</li>
+      <li>Business information shared during service engagement</li>
+    </ul>
+
+    <h3>2. Purpose of Use</h3>
+    <p>We use your information to deliver services, communicate effectively, improve our offerings, and comply with legal obligations.</p>
+
+    <h3>3. Data Security</h3>
+    <p>We implement reasonable technical and organizational safeguards to protect your data.</p>
+
+    <h3>4. Disclosure</h3>
+    <p>We do not sell your personal information. Data is shared only when legally required or with trusted partners.</p>
+
+    <h3>5. Cookies</h3>
+    <p>Cookies are used to improve website performance and user experience.</p>
+
+    <h3>6. Your Rights</h3>
+    <p>You may request access, correction, or deletion of your personal data.</p>
+
+    <h3>7. Contact</h3>
+    <p>Email: <strong>kognixtechnologies@gmail.com</strong></p>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Kognix Technologies
+  </footer>
+</div>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const current = html.getAttribute("data-theme");
+  html.setAttribute("data-theme", current === "dark" ? "light" : "dark");
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>
